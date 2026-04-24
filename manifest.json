@@ -1,0 +1,30 @@
+{
+  "title": "Playwright with AI Automation Testing",
+  "chapters": [
+    { "number": 1, "title": "JavaScript Basics", "slug": "01-javascript-basics", "file": "content/01-javascript-basics.md" },
+    { "number": 2, "title": "TypeScript Basics", "slug": "02-typescript-basics", "file": "content/02-typescript-basics.md" },
+    { "number": 3, "title": "Async JavaScript", "slug": "03-async-javascript", "file": "content/03-async-javascript.md" },
+    { "number": 4, "title": "Node.js Fundamentals", "slug": "04-nodejs-fundamentals", "file": "content/04-nodejs-fundamentals.md" },
+    { "number": 5, "title": "Software Testing Concepts", "slug": "05-software-testing-concepts", "file": "content/05-software-testing-concepts.md" },
+    { "number": 6, "title": "What is Playwright?", "slug": "06-what-is-playwright", "file": "content/06-what-is-playwright.md" },
+    { "number": 7, "title": "Writing Your First Test", "slug": "07-writing-your-first-test", "file": "content/07-writing-your-first-test.md" },
+    { "number": 8, "title": "Locators — Finding Elements", "slug": "08-locators", "file": "content/08-locators.md" },
+    { "number": 9, "title": "Page Actions", "slug": "09-page-actions", "file": "content/09-page-actions.md" },
+    { "number": 10, "title": "Assertions", "slug": "10-assertions", "file": "content/10-assertions.md" },
+    { "number": 11, "title": "Page Object Model (POM)", "slug": "11-page-object-model", "file": "content/11-page-object-model.md" },
+    { "number": 12, "title": "Data-Driven Testing", "slug": "12-data-driven-testing", "file": "content/12-data-driven-testing.md" },
+    { "number": 13, "title": "Network Interception", "slug": "13-network-interception", "file": "content/13-network-interception.md" },
+    { "number": 14, "title": "What are LLMs?", "slug": "14-what-are-llms", "file": "content/14-what-are-llms.md" },
+    { "number": 15, "title": "Prompt Engineering", "slug": "15-prompt-engineering", "file": "content/15-prompt-engineering.md" },
+    { "number": 16, "title": "RAG — Retrieval Augmented Generation", "slug": "16-rag", "file": "content/16-rag.md" },
+    { "number": 17, "title": "AI Agents", "slug": "17-ai-agents", "file": "content/17-ai-agents.md" },
+    { "number": 18, "title": "MCP & Playwright MCP", "slug": "18-mcp-playwright-mcp", "file": "content/18-mcp-playwright-mcp.md" },
+    { "number": 19, "title": "Git Fundamentals", "slug": "19-git-fundamentals", "file": "content/19-git-fundamentals.md" },
+    { "number": 20, "title": "GitHub Copilot", "slug": "20-github-copilot", "file": "content/20-github-copilot.md" },
+    { "number": 21, "title": "GitHub Actions & CI/CD", "slug": "21-github-actions-cicd", "file": "content/21-github-actions-cicd.md" },
+    { "number": 22, "title": "Docker & Playwright in Docker", "slug": "22-docker", "file": "content/22-docker.md" },
+    { "number": 23, "title": "SDET Role & GenAI in Testing", "slug": "23-sdet-role-genai", "file": "content/23-sdet-role-genai.md" },
+    { "number": 24, "title": "Capstone Project", "slug": "24-capstone-project", "file": "content/24-capstone-project.md" },
+    { "number": 25, "title": "Your Learning Path Forward", "slug": "25-learning-path-forward", "file": "content/25-learning-path-forward.md" }
+  ]
+}

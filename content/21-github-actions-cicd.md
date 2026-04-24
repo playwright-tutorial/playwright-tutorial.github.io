@@ -1,0 +1,49 @@
+# GitHub Actions & CI/CD
+
+CI/CD (Continuous Integration / Continuous Deployment) automatically runs your tests every time code changes. GitHub Actions is the most popular CI/CD tool and is free for public repos.
+
+## What is CI/CD?
+
+Every time a developer pushes code, GitHub Actions automatically: runs all tests, reports pass/fail, and blocks the merge if tests fail. This catches bugs before they reach production.
+
+## Playwright GitHub Actions Workflow
+
+```yaml
+# .github/workflows/playwright.yml
+name: Playwright Tests
+
+on:
+push:
+branches: [main]
+pull_request:
+branches: [main]
+
+jobs:
+test:
+runs-on: ubuntu-latest
+steps:
+- name: Checkout code
+uses: actions/checkout@v4
+
+- name: Setup Node.js
+uses: actions/setup-node@v4
+with:
+node-version: 20
+
+- name: Install dependencies
+run: npm ci
+
+- name: Install Playwright browsers
+run: npx playwright install --with-deps
+
+- name: Run Playwright tests
+run: npx playwright test
+
+- name: Upload test report
+uses: actions/upload-artifact@v4
+if: always()
+with:
+name: playwright-report
+path: playwright-report/
+retention-days: 30
+```
